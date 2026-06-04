@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #ffffff;
+            display: flex;
+            justify-content: flex-end;
+            align-items: flex-end;
+            min-height: 100vh;
+            padding: 60px;
+        }
+        .widget-box {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 24px;
+            width: 100%;
+            max-width: 320px;
+        }
+        h2 {
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 18px;
+            color: #000000;
+        }
+        .stack { display: flex; flex-direction: column; gap: 14px; }
+        .row { display: flex; align-items: center; gap: 12px; }
+        img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
+        .meta { display: flex; flex-direction: column; }
+        .name { font-size: 13px; font-weight: 600; color: #000000; }
+        .email { font-size: 11px; color: #718096; }
+    </style>
+</head>
+<body>
+    <div class="widget-box">
+        <h2>Contactos</h2>
+        <div class="stack">
+            <div class="row"><img src="../assets/images/helena.png"><div class="meta"><span class="name">Helena</span><span class="email">email@figmasfakedomain.net</span></div></div>
+            <div class="row"><img src="../assets/images/oscar.png"><div class="meta"><span class="name">Oscar</span><span class="email">email@figmasfakedomain.net</span></div></div>
+            <div class="row"><img src="../assets/images/daniel.png"><div class="meta"><span class="name">Daniel</span><span class="email">email@figmasfakedomain.net</span></div></div>
+            <div class="row"><img src="../assets/images/jay.png"><div class="meta"><span class="name">Daniel Jay Park</span><span class="email">email@figmasfakedomain.net</span></div></div>
+            <div class="row"><img src="../assets/images/mark.png"><div class="meta"><span class="name">Mark Rojas</span><span class="email">email@figmasfakedomain.net</span></div></div>
+        </div>
+    </div>
+</body>
+</html>

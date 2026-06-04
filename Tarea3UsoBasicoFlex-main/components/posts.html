@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posts</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .board {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 48px;
+            width: 100%;
+            max-width: 1020px;
+            flex-wrap: wrap;
+        }
+        .card { display: flex; flex-direction: column; width: 280px; }
+        .header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
+        .profile { display: flex; align-items: center; gap: 8px; }
+        .avatar { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; }
+        .meta { display: flex; flex-direction: column; }
+        .author { font-size: 12px; font-weight: 700; }
+        .group { font-weight: 400; color: #718096; }
+        .time { font-size: 10px; color: #a0aec0; }
+        .actions { font-size: 10px; font-weight: 700; cursor: pointer; }
+        .placeholder { width: 100%; height: 280px; background-color: #e2e8f0; border-radius: 4px; margin-bottom: 12px; }
+        .desc { font-size: 12px; margin-bottom: 12px; color: #000000; }
+        .footer { display: flex; align-items: center; gap: 14px; font-size: 12px; font-weight: 500; }
+        .item { display: flex; align-items: center; gap: 4px; }
+    </style>
+</head>
+<body>
+    <div class="board">
+        <div class="card">
+            <div class="header">
+                <div class="profile">
+                    <img src="../assets/images/helena.png" class="avatar">
+                    <div class="meta"><span class="author">Helena <span class="group">in Group name</span></span><span class="time">3 min ago</span></div>
+                </div>
+                <span class="actions">•••</span>
+            </div>
+            <div class="placeholder"></div>
+            <p class="desc">Post description</p>
+            <div class="footer"><div class="item"><span>♡</span> 2 likes</div><div class="item">💬 5 comments</div></div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <div class="profile">
+                    <img src="../assets/images/daniel.png" class="avatar">
+                    <div class="meta"><span class="author">Daniel <span class="group">in Group name</span></span><span class="time">5 min ago</span></div>
+                </div>
+                <span class="actions">•••</span>
+            </div>
+            <div class="placeholder"></div>
+            <p class="desc">Post description</p>
+            <div class="footer"><div class="item"><span>♡</span> 21 likes</div><div class="item">💬 4 comments</div></div>
+        </div>
+        <div class="card">
+            <div class="header">
+                <div class="profile">
+                    <img src="../assets/images/oscar.png" class="avatar">
+                    <div class="meta"><span class="author">Oscar <span class="group">in Group name</span></span><span class="time">10 min ago</span></div>
+                </div>
+                <span class="actions">•••</span>
+            </div>
+            <div class="placeholder"></div>
+            <p class="desc">Post description</p>
+            <div class="footer"><div class="item"><span>♡</span> 3 likes</div><div class="item">💬 7 comments</div></div>
+        </div>
+    </div>
+</body>
+</html>

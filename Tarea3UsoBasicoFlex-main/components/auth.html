@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create an account</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            position: relative;
+            padding: 20px;
+        }
+        .brand {
+            position: absolute;
+            top: 40px;
+            left: 40px;
+            font-size: 16px;
+            font-weight: 700;
+            color: #000000;
+        }
+        .form-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            width: 100%;
+            max-width: 310px;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 6px;
+            letter-spacing: -0.3px;
+        }
+        .subtitle {
+            font-size: 13px;
+            color: #4a5568;
+            margin-bottom: 20px;
+        }
+        input {
+            width: 100%;
+            padding: 10px 14px;
+            font-size: 14px;
+            border: 1px solid #cbd5e0;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            outline: none;
+        }
+        .btn-black {
+            width: 100%;
+            padding: 12px;
+            background-color: #000000;
+            color: #ffffff;
+            border: none;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 500;
+            cursor: pointer;
+            margin-bottom: 16px;
+        }
+        .separator {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            margin: 10px 0 16px 0;
+        }
+        .line { flex: 1; height: 1px; background-color: #e2e8f0; }
+        .sep-text { font-size: 11px; color: #a0aec0; padding: 0 8px; }
+        .btn-google {
+            width: 100%;
+            padding: 11px;
+            background-color: #e8e8e8;
+            border: none;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 600;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+        .btn-google img { width: 14px; height: 14px; }
+        .disclaimer {
+            font-size: 11px;
+            color: #718096;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="brand">MiApp</div>
+    <div class="form-wrapper">
+        <h2>Create an account</h2>
+        <div class="subtitle">Enter your email to sign up for this app</div>
+        
+        <input type="email" placeholder="email@domain.com">
+        <button class="btn-black">Sign up with email</button>
+        
+        <div class="separator">
+            <span class="line"></span>
+            <span class="sep-text">or continue with</span>
+            <span class="line"></span>
+        </div>
+        
+        <button class="btn-google">
+            <img src="../assets/icons/Google.png" alt=""> Google
+        </button>
+        
+        <div class="disclaimer">
+            By clicking continue, you agree to our <strong>Terms of</strong><br>
+            <strong>Service</strong> and <strong>Privacy Policy</strong>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros Ingredientes</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            max-width: 680px;
+            width: 100%;
+        }
+        h1 {
+            font-size: 42px;
+            font-weight: 700;
+            color: #000000;
+            letter-spacing: -1px;
+            margin-bottom: 12px;
+        }
+        p {
+            font-size: 14px;
+            color: #718096;
+            line-height: 1.5;
+            margin-bottom: 28px;
+            max-width: 500px;
+        }
+        .image-wrapper {
+            width: 100%;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Nuestros ingredientes</h1>
+        <p>Descubre la frescura y el origen de cada uno de los elementos que transforman nuestras recetas en experiencias culinarias memorables, seleccionados cuidadosamente del campo a tu mesa.</p>
+        <div class="image-wrapper">
+            <img src="../assets/images/banner.png" alt="Nuestros ingredientes">
+        </div>
+    </div>
+</body>
+</html>
